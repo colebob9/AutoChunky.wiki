@@ -4,7 +4,7 @@
 
 2. Download the script from this repo. [\[Stable releases\]](https://github.com/colebob9/AutoChunky/releases) [\[Most Recent Script\]](https://github.com/colebob9/AutoChunky/archive/master.zip)
 
-3. Make a file named `queue.txt` saved in the same directory as `render.py`. On each line of the file, put one name of each scene name in order.
+3. Make a file named `queue.txt` saved in the same directory as `render.py`. On their own lines, write the exact name of each scene you want rendered.
 
 Example:
 ```
