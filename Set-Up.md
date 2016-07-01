@@ -4,7 +4,7 @@
 
 2. Download the script from this repo. [\[Stable releases\]](https://github.com/colebob9/AutoChunky/releases) [\[Most Recent Script\]](https://github.com/colebob9/AutoChunky/archive/master.zip)
 
-3. Make a file named `queue.txt` saved in the same directory as `render.py`. On their own lines, write the exact name of each scene you want rendered.
+3. Make a text file named `queue.txt` saved in the same directory as `render.py`. On their own lines, write the exact name of each scene you want rendered.
 
 Example:
 ```
@@ -13,6 +13,6 @@ coolrender2
 ```
 4\. Download the Chunky "Launcher Only" .jar file [from the website](http://chunky.llbit.se/download.html) (even if you have Chunky already installed on your PC) and save it to the same directory as `render.py`.
 
-**Note:** If you don't already have Chunky installed on your PC, either install it normally or [use the instructions under the "Setting Things Up" section with the launcher.](http://chunky.llbit.se/headless.html)
+**Note:** If you don't already have Chunky installed and set up on your PC, either install it normally or [use the instructions under the "Setting Things Up" section with the launcher.](http://chunky.llbit.se/headless.html)
 
 5\. Run the python script. You can do this by opening a command prompt and typing `python render.py`.
