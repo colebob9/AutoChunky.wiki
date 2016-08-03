@@ -1,10 +1,12 @@
 # AutoChunky v1.0.0+ Set up:
 
-1. Make your scenes in Chunky.
+1\. Make your scenes in Chunky.
 
-2. Download the script from this repo. [\[Stable releases\]](https://github.com/colebob9/AutoChunky/releases) [\[Most Recent Script\]](https://github.com/colebob9/AutoChunky/archive/master.zip)
+2\. Download the script from this repo. [\[Stable releases\]](https://github.com/colebob9/AutoChunky/releases) [\[Most Recent Script\]](https://github.com/colebob9/AutoChunky/archive/master.zip)
 
-3. Make a text file named `queue.txt` saved in the same directory as `render.py`. On their own lines, write the exact name of each scene you want rendered.
+3\. Make a text file named `queue.txt` saved in the same directory as `render.py`. Make sure you're using something that saves as plain text like: Notepad, Notepad++, Sublime Text or TextEdit formatted as plain text.
+
+On their own lines, write the exact name of each scene you want rendered.
 
 Example:
 ```
