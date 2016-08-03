@@ -4,7 +4,7 @@
 
 2\. Download the script from this repo. [\[Stable releases\]](https://github.com/colebob9/AutoChunky/releases) [\[Most Recent Script\]](https://github.com/colebob9/AutoChunky/archive/master.zip)
 
-3\. Make a text file named `queue.txt` saved in the same directory as `render.py`. Make sure you're using something that saves as plain text like: Notepad, Notepad++, Sublime Text or TextEdit formatted as plain text.
+3\. Make a text file named `queue.txt` saved in the same directory as `render.py`. Make sure you're using something that saves as plain text like: [Notepad](https://en.wikipedia.org/wiki/Microsoft_Notepad), [Notepad++](https://notepad-plus-plus.org/), [Sublime Text](http://www.sublimetext.com/), or [TextEdit](https://en.wikipedia.org/wiki/TextEdit) formatted as plain text.
 
 On their own lines, write the exact name of each scene you want rendered.
 
